@@ -4,7 +4,7 @@ import kotlin.system.exitProcess
 
 class IO() {
     fun screen(tasks: TaskManager){
-        var controller =  TaskController(tasks)
+        val controller =  TaskController(tasks)
         var result: Result
         var command: Command
         while(true){
